@@ -1,3 +1,2 @@
-fastapi
-mangum
-pydantic
+fastapi==0.116.1
+pydantic==2.11.7
